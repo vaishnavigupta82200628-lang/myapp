@@ -1,0 +1,2 @@
+# Python dependencies will go here
+flask==2.3.0
